@@ -1,4 +1,4 @@
-import{r as c,j as e,f as U,e as G,L}from"./react-ejxvgBWH.js";import{d as P,a5 as I,e as M,k as F,U as H,a6 as B,n as O,A as R}from"./index-CkhY25h_.js";import{A as z}from"./arrow-left-LI6lZKAz.js";import"./motion-C9Hv2T4Q.js";const D=`
+import{r as c,j as e,f as U,e as G,L}from"./react-ejxvgBWH.js";import{d as P,a5 as I,e as M,k as F,U as H,a6 as B,n as O,A as R}from"./index-BGm1_vRy.js";import{A as z}from"./arrow-left-2qnvPGKj.js";import"./motion-C9Hv2T4Q.js";const D=`
 attribute vec2 a_position;
 void main() { gl_Position = vec4(a_position, 0.0, 1.0); }`,V=`
 #ifdef GL_FRAGMENT_PRECISION_HIGH
