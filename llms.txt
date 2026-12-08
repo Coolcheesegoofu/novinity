@@ -9,7 +9,6 @@ Novinity is in preview: the sample novels below were written in advance, and rea
 - [Explore](https://novinity.ai/explore/): Browse 12 sample novels by Novinity, from time-slip mysteries to epic fantasy, romance and science fiction. Each has a painted cover and a free chapter.
 - [Start your novel](https://novinity.ai/create/): Start your personalized novel. Pick a genre, describe the story you want, set the length and tone, and Novinity plans and writes the book for you.
 - [Pricing](https://novinity.ai/pricing/): Pay per book: short story $3, novella $6, novel $10, epic $14. Memberships from $4 a month take money off every book.
-- [FAQ](https://novinity.ai/faq/): Answers about Novinity: who writes the book, how long it is (40 to 450 pages), changing the plan, EPUB and PDF downloads, privacy and what you own.
 
 ## Sample novels
 - [The Last Passenger](https://novinity.ai/book/last-passenger/): The Last Passenger, a sample novel by Novinity. In the winter of 1953 the down mail makes an unscheduled stop every night at Carrow Halt, closed since 1939…
